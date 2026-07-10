@@ -1,0 +1,15 @@
+[package]
+name = "imgmanager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+eframe = "0.28.1"
+image = { version = "0.25.2", features = ["png", "jpeg", "webp", "avif"] }
+rayon = "1.10"
+regex = "1.10"
+blake3 = "1.5"
+rfd = "0.14"
+walkdir = "2.5"
+num_cpus = "1.16"
